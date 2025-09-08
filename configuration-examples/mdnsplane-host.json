@@ -1,0 +1,35 @@
+{
+  "ifaces": [],
+  "allow": [],
+  "quiet": false,
+  "metrics_addr": ":9465",
+  "console_max_lines": 20000,
+  "log_packets": true,
+  "acls": {},
+  "services": [
+    {
+      "type": "_http._tcp",
+      "name": "mdnsplane API",
+      "port": 8080,
+      "txt": ["via=mdnsplane", "env=dev"]
+    },
+    {
+      "type": "_ssh._tcp",
+      "name": "Host SSH",
+      "port": 22,
+      "txt": []
+    },
+    {
+      "type": "_prometheus._tcp",
+      "name": "Prometheus Metrics",
+      "port": 9465,
+      "txt": ["path=/metrics"]
+    },
+    {
+      "type": "_smb._tcp",
+      "name": "File Share",
+      "port": 445,
+      "txt": []
+    }
+  ]
+}

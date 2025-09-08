@@ -1,0 +1,32 @@
+{
+  "metrics_addr": ":9465",
+  "log_packets": true,
+  "ifaces": [],
+  "acls": {},
+  "services": [
+    {
+      "type": "_http._tcp",
+      "name": "Camera UI",
+      "port": 80,
+      "host": "cam1.local.",
+      "ips": ["192.168.1.60"],
+      "txt": ["device=camera", "ui=http"]
+    },
+    {
+      "type": "_ipp._tcp",
+      "name": "Office Printer",
+      "port": 631,
+      "host": "office-printer.local.",
+      "ips": ["192.168.1.50"],
+      "txt": ["txtvers=1","qtotal=1"]
+    },
+    {
+      "type": "_ssh._tcp",
+      "name": "Lab SSH",
+      "port": 22,
+      "host": "labbox.local.",
+      "ips": ["192.168.1.77"],
+      "txt": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "ifaces": ["eno1", "tailscale0"],
+  "allow": [],
+  "log_packets": true,
+  "metrics_addr": ":9465",
+  "acls": {}
+}

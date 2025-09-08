@@ -1,0 +1,10 @@
+{
+  "ifaces": ["eno1", "tailscale0"],
+  "metrics_addr": ":9465",
+  "log_packets": true,
+  "allow": ["_http._tcp", "_ipp._tcp"],
+  "acls": {
+    "eno1": { "deny": ["_googlecast._tcp"], "allow": [] },
+    "wg0":  { "allow": ["_http._tcp", "_ipp._tcp"], "deny": [] }
+  }
+}
